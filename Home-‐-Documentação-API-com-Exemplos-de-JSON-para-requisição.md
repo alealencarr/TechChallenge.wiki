@@ -25,7 +25,6 @@ Permite criar, alterar, consultar e deletar produtos do sistema. Produtos são c
 
 | Método | Endpoint                  | Descrição                       |
 |--------|---------------------------|--------------------------------|
-| GET    | /api/produto              | Lista todos os produtos         |
 | GET    | /api/produto/{id}         | Obtém um produto pelo Id        |
 | POST   | /api/produto/criar        | Cria um novo produto            |
 | PUT    | /api/produto/alterar/{id} | Atualiza um produto existente   |
