@@ -151,7 +151,6 @@ Gerencia os pedidos feitos pelos clientes.
 
 |Método | Endpoint | Descrição |
 |-- | -- | -- |
-|GET | /api/pedido | Lista todos os pedidos |
 |GET | /api/pedido/{id} | Obtém um pedido pelo Id |
 |POST | /api/pedido | Cria um novo pedido |
 |PATCH | /api/pedido/finalizar/{id} | finalizar um pedido |
