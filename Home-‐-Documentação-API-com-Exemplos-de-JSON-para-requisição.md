@@ -167,7 +167,42 @@ Gerencia os pedidos feitos pelos clientes.
 |PATCH | /api/pedido/finalizar/{id} | finalizar um pedido |
 |PATCH | /api/pedido/alterarStatus/{id} | alterar o status de um pedido |
 
-Exemplo JSON para criação/alteração
+Exemplo JSON para criação
+
+```json
+{
+  "itens": [
+    {
+      "id": "308a21a8-9ca8-479a-9e08-08fff1d87632",
+      "quantidade": 2,
+      "ingredientes": [
+      {
+        "quantidade": 11,
+        "id": "10000000-0000-0000-0000-000000000011"
+      },
+      {
+        "quantidade": 11,
+        "id": "10000000-0000-0000-0000-000000000014"
+      },
+      {
+        "quantidade": 11,
+        "id": "10000000-0000-0000-0000-000000000020"
+      },
+      {
+        "quantidade": 11,
+        "id": "10000000-0000-0000-0000-000000000022"
+      }
+    ]
+    },
+    {
+      "id": "2721c718-5b38-42c1-a540-35d46e38b8fb",
+      "quantidade": 2  
+    }
+  ] 
+}
+```
+
+ 
  
 
 
