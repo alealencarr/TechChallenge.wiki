@@ -198,7 +198,8 @@ Exemplo JSON para criação
       "id": "2721c718-5b38-42c1-a540-35d46e38b8fb",
       "quantidade": 2  
     }
-  ] 
+  ],
+  "clientId": "cee89b37-2d2c-4168-bb8d-7cd2c7620ca5"
 }
 ```
 
