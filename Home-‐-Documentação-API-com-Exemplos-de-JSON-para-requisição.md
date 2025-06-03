@@ -240,7 +240,7 @@ Exemplo JSON para criação
       "quantidade": 2  
     }
   ],
-  "clientId": "cee89b37-2d2c-4168-bb8d-7cd2c7620ca5"
+  "clienteId": "cee89b37-2d2c-4168-bb8d-7cd2c7620ca5"
 }
 ```
 
